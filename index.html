@@ -3,25 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Form Sign In - UGD3</title>
+    <title>Form Sign In - DOM Manipulation</title>
+    
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="login-card">
+
+    <div class="signin-form">
         <h2>Form Sign In</h2>
-        <hr>
-        <form id="loginForm">
-            <div class="input-group">
-                <label for="username">Username</label>
-                <input type="text" id="username" placeholder="Masukkan Username">
-            </div>
-            <div class="input-group">
-                <label for="password">Password</label>
-                <input type="password" id="password" placeholder="Masukkan Password">
-            </div>
-            <hr>
-            <button type="submit" id="signInBtn">Sign In</button>
-        </form>
+        <hr style="border: 0.5px solid #ccc; margin-bottom: 20px;">
+        
+        <h5>Username</h5>
+        <input type="text" id="username" placeholder="Masukkan Username">
+        
+        <h5>Password</h5>
+        <input type="password" id="password" placeholder="Masukkan Password">
+        
+        <hr style="border: 0.5px solid #ccc; margin-top: 20px; margin-bottom: 20px;">
+        
+        <button id="signin">Sign In</button>
     </div>
 
     <script src="script.js"></script>

@@ -1,12 +1,26 @@
-document.getElementById('loginForm').addEventListener('submit', function(event) {
-    event.preventDefault();
+document.addEventListener("DOMContentLoaded", function () {
+    let signIn = document.getElementById("signin");
 
-    const username = document.getElementById('username').value;
-    const password = document.getElementById('password').value;
+    signIn.addEventListener("click", function () {
+        let usn = document.getElementById("username").value.trim();
+        let pass = document.getElementById("password").value.trim();
+        let position = document.getElementById("password");
+        let errorBefore = document.getElementById("msgError");
+        if (errorBefore) {
+            errorBefore.remove();
+        }
 
-    if (username.trim() === "" || password.trim() === "") {
-        alert("Username atau Password tidak boleh kosong.");
-    } else {
-        window.location.href = "https://www.instagram.com/vrenzhen_?igsh=bjVhZWJ2bGZ3cGRv";
-    }
-});
+        if (usn == "" || pass == "") {
+            let msgError = document.createElement("p");
+            msgError.id = "msgError";
+            msgError.style.color = "red";
+            msgError.style.fontSize = "12px";
+            msgError.style.marginLeft = "5px";
+            msgError.style.textAlign = "left";
+            msgError.textContent = "Username atau Password Tidak Boleh Kosong";
+            position.after(msgError);
+        } else {
+            window.open("https://www.instagram.com/vrenzhen_?igsh=bjVhZWJ2bGZ3cGRv");
+        }
+    })
+} )
